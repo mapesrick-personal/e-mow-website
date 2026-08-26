@@ -30,7 +30,7 @@ export function About() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
             </div>
 
-            <div className="space-y-6">
+            <div className="space-y-6 flex flex-col items-center text-center md:items-start md:text-left">
               <h2 className="text-4xl md:text-5xl font-black text-white">
                 Who we <span className="text-purple-400">are</span>
               </h2>
@@ -44,7 +44,7 @@ export function About() {
                 If you have a few neighbors interested, ask about a route and referral discounts.
               </p>
 
-              <div className="flex justify-start pt-2">
+              <div className="flex justify-center md:justify-end w-full pt-2">
                 <div className="w-48 h-auto drop-shadow-2xl hover:scale-105 transition-transform duration-300">
                   <EmowCrewCharacters />
                 </div>
