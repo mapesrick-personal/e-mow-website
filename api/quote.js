@@ -21,6 +21,7 @@ export async function POST(req) {
       frequency,
       lawnSize,
       message,
+      smsConsent,
     } = data
 
     const emailResult = await resend.emails.send({

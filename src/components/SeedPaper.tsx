@@ -12,9 +12,6 @@ export function SeedPaper() {
           Our door hangers are printed on wildflower seed paper. Plant them under a thin layer of
           soil, water until established, and you'll have wildflowers where the flyer used to be.
         </p>
-        <p className="text-lg text-gray-400 leading-relaxed">
-          We figured if a flyer is going to end up in your yard either way, it might as well grow.
-        </p>
       </div>
     </section>
   );
