@@ -27,7 +27,7 @@ const faqs = [
     value: 'service-area',
     question: "What's your service area?",
     answer:
-      "Focused on Ankeny, Urbandale, and surrounding Central Iowa neighborhoods. If you're a few miles outside that, text us anyway. We'd rather quote it and decide than turn you away sight unseen.",
+      "Focused on Des Moines, Ankeny, Urbandale, Grimes, Johnston, and Waukee. If you're a few miles outside that, text us anyway, good chance we'll send a quote!",
   },
 ];
 
