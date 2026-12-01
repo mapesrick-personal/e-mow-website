@@ -11,8 +11,7 @@ export function About() {
           </h2>
           <p className="text-lg text-gray-300 leading-relaxed text-center">
             Electric mowers are quieter, cleaner, and don't drip oil on your driveway. Your dog
-            will thank you. Your neighbors will too. We just like that the equipment doesn't smell
-            like a lawnmower.
+            will thank you.
           </p>
         </div>
       </section>
@@ -38,8 +37,8 @@ export function About() {
                 <p className="text-lg text-gray-300 leading-relaxed">
                   We're a small, father/son team, running an{' '}
                   <span className="text-green-400 font-semibold">electric-only mowing service</span>{' '}
-                  in Central Iowa. We started Emow because we wanted lawncare that was easier to
-                  schedule, quieter to listen to, and better for the environment.
+                  in Central Iowa. We started Emow because we wanted lawncare that was easy to
+                  schedule, quiet, and better for the environment.
                 </p>
                 <p className="text-lg text-gray-300 leading-relaxed">
                   If you have a few neighbors interested, ask about a route and referral discounts.
