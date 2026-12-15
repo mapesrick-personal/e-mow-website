@@ -20,7 +20,7 @@ export function Hero() {
         {/* Logo Image */}
         <div className="flex justify-center mb-6 sm:mb-8">
           <img
-            src="/images/emow-logo.png"
+            src="/images/emow-logo.jpg"
             alt="E-MOW Lawncare"
             className="w-48 sm:w-72 md:w-96 h-auto drop-shadow-2xl hover:scale-105 transition-transform duration-300"
           />
