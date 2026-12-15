@@ -1,4 +1,4 @@
-import { ArrowLeft, Snowflake } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import { Header } from '../components/Header'
 import { SnowQuoteForm } from '../components/SnowQuoteForm'
 import { Footer } from '../components/Footer'
@@ -20,10 +20,11 @@ export function Snow() {
 
           <div className="text-center">
             <div className="flex justify-center mb-6">
-              <div className="relative">
-                <Snowflake className="w-14 h-14 text-blue-400" />
-                <div className="absolute inset-0 blur-2xl bg-blue-500/30" />
-              </div>
+              <img
+                src="/images/emow-logo.jpg"
+                alt="E-MOW / E-Snow crew"
+                className="w-64 md:w-80 h-auto drop-shadow-2xl hover:scale-105 transition-transform duration-300"
+              />
             </div>
 
             <h1 className="text-4xl md:text-6xl font-black text-white tracking-tight mb-6">
