@@ -21,8 +21,8 @@ export function Snow() {
           <div className="text-center">
             <div className="flex justify-center mb-6">
               <img
-                src="/images/emow-logo.jpg"
-                alt="E-MOW / E-Snow crew"
+                src="/images/esnow-logo.webp"
+                alt="E-Snow crew"
                 className="w-64 md:w-80 h-auto drop-shadow-2xl hover:scale-105 transition-transform duration-300"
               />
             </div>
